@@ -6,18 +6,17 @@ DeepL Pro Desktop — Windows setup and configuration · Premium workspace · Ze
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Deepl Pro Desktop** for Windows.
+> **This is the download page.** Use the link below to get **Deepl Pro Desktop** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[hytrpaswdhn.moltora.com](https://hytrpaswdhn.moltora.com/)** |
-| **Full URL** | `https://hytrpaswdhn.moltora.com/` |
+| **Direct link** | **[Download](https://awacgbvoldr.peltruno.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[hytrpaswdhn.moltora.com](https://hytrpaswdhn.moltora.com/)** in your browser
+1. Open **[Install](https://awacgbvoldr.peltruno.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
